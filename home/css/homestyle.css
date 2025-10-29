@@ -1,0 +1,254 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: #cfadf9;
+}
+.main{
+    max-width: 1500px;
+    margin: auto;
+    text-align: center;
+    border: 0px solid #cfadf9;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(250, 183, 248);
+    padding: 20px 50px;
+    position: relative;
+}
+
+.logo{
+    font-size: 40px;
+    color: darkorchid;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.toggle-button{
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.toggle-button .bar{
+    width: 35px;
+    height: 4px;
+    border-radius: 5px;
+    background-color: #ffffff;
+    margin: 3px 0px;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li{
+    margin-right: 25px;
+}
+
+.nav-links li a{
+    font-size: 1.3em;
+    color: #bb7575;
+    text-decoration: none;
+    transition:  0.5s ease;
+
+}
+
+.nav-links li a:hover{
+    color: #880957;
+}
+
+.main h1{
+    color: rgb(209, 133, 247);
+    
+}
+
+.UpperSection{
+    max-width: 1280;
+    flex-wrap: wrap;
+    display: flex;
+    margin: auto;
+}
+
+.UpperItems{
+    flex-basis: auto;
+    display: flex;
+    margin: 0%;
+}
+
+.UpperItems img{
+    width: 100%;
+    height: 100%;
+}
+
+/*card code*/
+
+.card-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 0px;
+}
+
+.card{
+    width: 420px;
+    background-color: rgb(249, 181, 249);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 4px rgba(0,0,0,0.2);
+    margin: 20px;
+}
+
+.card img{
+    width: 100%;
+    height: auto;
+}
+
+.card-container{
+    padding: 33px;
+}
+
+.card-content h3{
+    font-size: 28px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.card-content p{
+    color: #666;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.card-content .btn{
+    display: inline-block;
+    padding: 8px 16px;
+    background-color: #111;
+    text-decoration: none;
+    border-radius: 10px;
+    margin-top: 10px;
+    color: white;
+}
+
+
+/*CODE OF SLIDER*/
+
+.slider-container {
+    position: relative;
+    max-width: 800px;
+    margin: 50px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.slider {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slider img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 24px;
+    border-radius: 50%;
+    user-select: none;
+}
+
+.prev { left: 0px; }
+.next { right: 0px; }
+
+.prev:hover, .next:hover {
+    background-color: rgba(0,0,0,0.8);
+}
+
+
+
+
+
+  /*footer code*/
+
+
+  .footer {
+    background-color:rgb(250, 183, 248);
+    color: #ffffff;
+    padding: 40px 20px 20px;
+    font-size: 15px;
+  }
+  
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+  }
+  
+  .footer-section {
+    flex: 1;
+    min-width: 250px;
+  }
+  
+  .footer-section h2 {
+    margin-bottom: 15px;
+    color:darkorchid;
+  }
+  
+  .footer-section p,
+  .footer-section ul,
+  .footer-section a {
+    color: darkorchid;
+    text-decoration: none;
+  }
+  
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-section ul li {
+    margin-bottom: 10px;
+  }
+  
+  .footer-section ul li a:hover {
+    color: #e28cfe;
+  }
+  
+  .socials a img {
+    width: 24px;
+    margin-right: 10px;
+    filter: brightness(0.8);
+    transition: filter 0.3s ease;
+  }
+  
+  .socials a img:hover {
+    filter: brightness(1.2);
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    border-top: 1px solid #444;
+    padding-top: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+  }
+  

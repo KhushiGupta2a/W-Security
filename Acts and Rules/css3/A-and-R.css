@@ -1,0 +1,172 @@
+*{
+    margin:0px;
+    padding:0px;
+    font-family: sans-serif;
+}
+.main{
+    max-width: 1500px;
+    margin: auto;
+    text-align: center;
+    border: 1px solid #cfadf9;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(250, 183, 248);
+    padding: 20px 50px;
+    position: relative;
+}
+.logo{
+    font-size: 30px;
+    color: darkorchid;
+    font-weight: bold;
+}
+
+.toggle-button{
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.toggle-button .bar{
+    width: 35px;
+    height: 4px;
+    border-radius: 5px;
+    background-color: #ffffff;
+    margin: 3px 0px;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li{
+    margin-right: 25px;
+}
+
+.nav-links li a{
+    font-size: 17px;
+    color: #140d0d;
+    text-decoration: none;
+    transition:  0.4s ease;
+
+}
+
+.nav-links li a:hover{
+    color: #880957;
+}
+
+.main h1{
+    color: rgb(209, 133, 247);
+    
+}
+
+.UpperSection{
+    max-width: 1280;
+    flex-wrap: wrap;
+    display: flex;
+    margin: auto;
+}
+
+.UpperItems{
+    flex-basis: auto;
+    display: flex;
+    margin: 0%;
+}
+
+.UpperItems img{
+    width: 100%;
+    height: 100%;
+}
+
+.btn-download {
+  background-color: #f8c146;
+  color: #000;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.btn-download:hover {
+  background-color: #e0ac2d;
+}
+
+
+
+.entry-header {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+
+  /*footer code*/
+
+
+  .footer {
+    background-color:rgb(250, 183, 248);
+    color: #ffffff;
+    padding: 40px 20px 20px;
+    font-size: 15px;
+  }
+  
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+  }
+  
+  .footer-section {
+    flex: 1;
+    min-width: 250px;
+  }
+  
+  .footer-section h2 {
+    margin-bottom: 15px;
+    color:darkorchid;
+  }
+  
+  .footer-section p,
+  .footer-section ul,
+  .footer-section a {
+    color: darkorchid;
+    text-decoration: none;
+  }
+  
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-section ul li {
+    margin-bottom: 10px;
+  }
+  
+  .footer-section ul li a:hover {
+    color: #e28cfe;
+  }
+  
+  .socials a img {
+    width: 24px;
+    margin-right: 10px;
+    filter: brightness(0.8);
+    transition: filter 0.3s ease;
+  }
+  
+  .socials a img:hover {
+    filter: brightness(1.2);
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    border-top: 1px solid #444;
+    padding-top: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+  }
+  

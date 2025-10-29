@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <![endif]-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>W+ Security</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        
+        <!--link swiper css-->
+        <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+        />
+
+        <link rel="stylesheet" href="css/homestyle.css">
+        <link rel="stylesheet" href="css/homeMedia.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        
+
+    </head>
+    <body>
+        <div class="navbar">
+            <div class="logo">W+ Security</div>
+            <div class="toggle-button" id="toggleButton">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="/home/home.html">Home</a></li>
+                <li><a href="/About-US/About-US.html">About</a></li>
+                <li><a href="/Acts and Rules/A-and-R.html">Acts and Rules</a></li>
+                <li><a href="/Media/Media.html">Media</a></li>
+                <li><a href="/Contact-US/Contact-US.html">Contact-Us</a></li>  
+                <li><a href="/login/signup.html">Sign-up</a></li>  
+                <li><a href="/login/login.html">Login</a></li>                
+            </ul>
+        </div>
+
+        <script type="text/javascript">
+
+            const toggleButton = document.getElementById('toggleButton');
+            const navLinks = document.getElementById('navLinks');
+
+            toggleButton.addEventListener('click', () =>{
+                navLinks.classList.toggle('active');
+            });
+
+        </script>
+        
+        <div class="UpperSection">
+            
+            <div class="UpperItems">
+                <img src="women-Helpline.jpg"/>
+            </div>
+
+        </div>
+        
+        <script src="" async defer></script>
+
+        <!--Card Design-->
+        <div class="card-container">
+            <div class="card">
+                <img src="image/image1.jpg" alt="">
+                <div class="card-content">
+                    <h3> About-US</h3>
+                    <center>
+                    <p>Our website is dedicated to spreading awareness and empowering women through knowledge and support.
+                    </p>
+                    
+                    <a href="/About-US/About-US.html" class="btn">Read More</a>
+                    </center>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="image/image2.jpg" alt="">
+                <div class="card-content">
+                    <h3> Acts and Rules</h3>
+                    <center>
+                    <p>Our mission is to raise awareness and promote women's safety through information, support, and empowerment.
+                    </p>
+                    <a href="/Acts and Rules/A-and-R.html" class="btn">Read More</a>
+                    </center>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="image/image3.jpg" alt="">
+                <div class="card-content">
+                    <h3> Contact-US</h3>
+                    <center>
+                    <p>
+                        Our mission is to raise awareness and promote women's safety through information, support, and empowerment.
+                    </p>
+                    <a href="/Contact-US/Contact-US.html" class="btn">Read More</a>
+                    </center>
+                </div>
+            </div>
+        </div>
+        <!--slider start-->
+        <div class="slider-container">
+            <div class="slider">
+                <img src="image/image4.png" alt="Women's Rights">
+                <img src="image/image5.jpg" alt="Safety Tips">
+                <img src="image/image8.jpg" alt="Helpline Support">
+                <!--<img src="image/image7.jpg" alt="Helpline Support">-->
+            </div>
+            <button class="prev">&#10094;</button>
+            <button class="next">&#10095;</button>
+        </div>
+    
+        <script src="script.js"></script>
+        <!--SLIDER END-->
+
+       <!--footer start here-->
+       <footer class="footer">
+        <div class="footer-container">
+      
+          <div class="footer-section about">
+            <h2>About</h2>
+            <p>Our mission is to raise awareness and promote women's safety through information, support, and empowerment.</p>
+          </div>
+      
+          <div class="footer-section links">
+            <h2>Quick Links</h2>
+            <ul>
+              <li><a href="/home/home.html">Home</a></li>
+              <li><a href="/Media/Media.html">Media</a></li>
+              <li><a href="/Acts and Rules/A-and-R.html">Acts and Rules</a></li>
+              <li><a href="/Contact-US/Contact-US.html">Contact-US</a></li>
+            </ul>
+          </div>
+      
+          <div class="footer-section contact">
+            <h2>Contact Us</h2>
+            <p>Email: support@womensafety.org</p>
+            <p>https://www.ncw.gov.in</p>
+            <p>Phone: 7827-170-170</p>
+            <div class="socials">
+              <a href="#"><img src="icons/google.png" alt="Google"></a>
+              <a href="#"><img src="icons/twitter.png" alt="Twitter"></a>
+              <a href="#"><img src="icons/insta.jpg" alt="Instagram"></a>
+              <a href="#"><img src="icons/facebook.png" alt="Facebook"></a>
+            </div>
+          </div>
+      
+        </div>
+      
+        <div class="footer-bottom">
+          <p>&copy; 2025 Women’s Safety. All rights reserved.</p>
+        </div>
+      </footer>
+      
+      <!--footer end here-->
+      
+    </body>
+</html>
